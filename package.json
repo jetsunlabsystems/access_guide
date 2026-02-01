@@ -1,0 +1,22 @@
+{
+  "name": "access-data-table-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "lucide-react": "^0.278.0",
+    "next": "^16.1.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+  ,
+  "devDependencies": {
+    "tailwindcss": "^3.4.8",
+    "postcss": "^8.4.23",
+    "autoprefixer": "^10.4.14"
+  }
+}
